@@ -1,0 +1,6 @@
+{
+  // Cloudflare : ne publier que le site Curious Wolf
+  "name": "curiouswolf",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./curious-wolf" }
+}

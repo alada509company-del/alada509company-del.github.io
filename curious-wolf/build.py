@@ -3,7 +3,7 @@ import json, html, pathlib
 R = pathlib.Path(__file__).parent
 V = json.loads((R/'data/videos.json').read_text())
 E = html.escape
-BASE = 'https://alada509company-del.github.io/curious-wolf/'
+BASE = 'https://curiouswolf.alada509company.workers.dev/'
 YT = 'https://www.youtube.com/@CuriousWolfyt'
 yt = lambda i, t=0: f'https://www.youtube.com/watch?v={i}' + (f'&t={t}s' if t else '')
 MO = dict(en='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(),
