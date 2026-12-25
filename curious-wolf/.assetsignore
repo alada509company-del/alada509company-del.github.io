@@ -1,3 +1,4 @@
 *.py
 data
 __pycache__
+i18n
