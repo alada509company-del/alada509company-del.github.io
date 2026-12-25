@@ -1,0 +1,79 @@
+home=Curious Wolf: seltsam, aber wahr
+desc=Curious Wolf erzählt wahre Geschichten über die seltsamsten Orte und Funde der Erde, von einem vereisten Gipfel in den Anden bis zu einem See unter dem Eis der Antarktis.
+vid=Videos
+jour=Journal
+how=So arbeiten wir
+skip=Zum Inhalt
+intro=Wahre Geschichten über die seltsamsten Orte der Erde. Beginne auf dem Gipfel eines Vulkans und geh immer tiefer.
+sub=Zum YouTube-Kanal
+stops=Stationen
+surface=Die Oberfläche
+latest=Neueste Videos
+all=Alle Videos auf YouTube
+jh=Aus dem Journal
+lh=Ein Rudel, vierzehn Sprachen
+lp=Dieselben Geschichten, für jedes Publikum auf einem eigenen Kanal erzählt. Das Original ist auf Englisch.
+wh=Wie ein Video entsteht
+wp1=Wir beginnen mit einer Frage und suchen nach veröffentlichter Forschung, bevor wir ein Wort schreiben. Wenn sich Fachleute uneinig sind, sagen wir das.
+wp2=Jedes Skript wird neu geschrieben. Die Videos nutzen Karten, Archivbilder und kurze Ausschnitte anderer Creator, die im Bild genannt werden.
+wl=Die ganze Methode lesen
+cred=Bildnachweise
+cl=Fotos zugeschnitten und skaliert. Alle stammen von Wikimedia Commons.
+pd=Gemeinfrei
+foot=Curious Wolf ist ein unabhängiger Kanal. Du erreichst uns über einen Kommentar unter jedem Video.
+src=Quellen
+watch=Video ansehen
+more=Mehr aus dem Journal
+eng=auf Englisch
+langs=Sprache
+s1=Drei Kinder schlafen auf dem Gipfel eines Vulkans|1999 gruben Archäologen in einer Steinplattform nahe dem Gipfel des Llullaillaco, zwischen Argentinien und Chile. Sie fanden drei Inka-Kinder, seit 500 Jahren gefroren und fast unversehrt.|Doku ansehen, 1 Std.|Der Vulkan Llullaillaco
+s2=Ein Mordopfer wartet 5300 Jahre auf ein Röntgenbild|Zwei Wanderer glaubten, einen verunglückten Bergsteiger gefunden zu haben. Ötzi trug ein Kupferbeil wie dieses und in der Schulter eine Pfeilspitze aus Feuerstein, die zehn Jahre lang niemand bemerkte.|Ötzis Geschichte ansehen, 16 Min.|Nachbildung von Ötzis Kupferbeil
+s3=Du könntest das Auge der Sahara durchqueren, ohne es zu sehen|Aus dem All ist es eine perfekte Zielscheibe, rund 40 km breit. Vom Boden aus sieht es so aus. Es ist kein Einschlagkrater, sondern eine Gesteinskuppel, die die Erosion flach abgetragen hat.|Diesen Teil des Wüstenvideos ansehen|Die Richat-Struktur vom Boden aus
+s4=Der Klumpen im Fluss ist ein Tier. Genauer: Tausende.|Er fühlt sich an wie Gelee und sieht aus wie ein Gehirn. Pectinatella magnifica ist eine Kolonie winziger Filtrierer, jeder kleiner als ein Reiskorn.|Auf Platz eins ansehen|Hände halten eine Kolonie von Pectinatella magnifica
+s5=Pompeji wurde verschüttet, dann missverstanden|Asche und Bims bedeckten die Stadt bis zu sechs Meter hoch. Über Generationen erzählten wir Geschichten über die Opfer. 2024 widersprach ihre DNA mehreren davon.|Doku ansehen, 20 Min.|Eine Mauer in Pompeji, dahinter der Vesuv
+s6=Neunundfünfzig Särge, noch immer versiegelt|2020 stiegen Archäologen nahe der ältesten Pyramide Ägyptens in Schächte unter dem Sand und fanden bemalte Särge, im Dunkeln gestapelt. Seit 2500 Jahren hatte sie niemand geöffnet.|Doku ansehen, 19 Min.|Die Stufenpyramide des Djoser in Sakkara
+s7=Der schönste Raum, der dich töten kann|Such den Menschen im Bild. In der Mine von Naica wuchsen Gipskristalle so lang wie ein Bus, bei 58 °C und fast 100 % Luftfeuchtigkeit. Ohne Kühlanzug bleiben dir nur Minuten.|Das Kapitel über Naica ansehen|Riesige Gipskristalle in der Mine von Naica, mit einem Menschen als Größenvergleich
+s8=Der Grund der tiefsten bekannten Höhle|Der Abstieg in die Werjowkina-Höhle im Kaukasus dauert Tage. 2018 musste ein Team, das nahe dem Grund lagerte, um sein Leben klettern, während hinter ihm das Wasser stieg.|Das Kapitel über Werjowkina ansehen|Ein Höhlenforscher am Seil in einem riesigen Schacht der Werjowkina-Höhle
+s9=Ein See, der seit Millionen Jahren keinen Himmel gesehen hat|Diese glatte Form ist der Wostoksee, per Radar aus dem All gesehen. 2012 erreichten Bohrer sein Wasser, durch fast vier Kilometer antarktisches Eis.|Das Kapitel über den Wostoksee ansehen|Radar-Satellitenbild des Eises über dem Wostoksee
+== about
+So arbeiten wir|Curious Wolf erzählt wahre Geschichten über Orte, Funde und Phänomene, die erfunden klingen. So gehen wir vor.
+# Zuerst die Recherche
+Ein Thema wird erst dann zum Video, wenn es etwas Handfestes zu lesen gibt: eine veröffentlichte Studie, einen Grabungsbericht, die Seite eines Museums oder einer Behörde. Die Quellen stehen in der Videobeschreibung. Fehlt eine oder haben wir uns geirrt, schreib es uns in die Kommentare.
+# Gesichert oder noch umstritten
+Rätsel sind interessanter, wenn man die Belege kennt. Wir trennen, was gesichert ist, von dem, worüber noch gestritten wird. Hat eine Legende eine ganz gewöhnliche Erklärung, dann nennen wir sie.
+# Text und Bild
+Für jedes Video schreiben wir ein neues Skript. Die Bilder verbinden Karten, Schaubilder, Museums- und Archivfotos sowie kurze Ausschnitte anderer Creator, die wir kommentieren. Jeder Ausschnitt wird im Bild genannt.
+# Wo wir KI einsetzen
+Erzählstimme und Übersetzung entstehen mit KI-Werkzeugen, ebenso einige Illustrationen, darunter die Vorschaubilder. Eine Illustration schafft Stimmung. Sie ist kein Foto und gilt nie als Beleg. Die Fotos auf dieser Website sind echt, ihre Urheber stehen am Ende jeder Seite.
+# Vierzehn Sprachen
+Zuerst kommt Englisch. Danach werden die Geschichten für dreizehn weitere Kanäle angepasst, damit alle sie in der Sprache hören können, in der sie denken.
+== river-blob
+Was der Klumpen im Fluss wirklich ist|Unser Videotitel sagte: „Niemand kann es erklären“. Biologen können es. Hier ist die Antwort, ganz ohne Spannung.
+Jeden Sommer zieht jemand einen schleimigen Klumpen von der Größe eines Fußballs aus einem See und postet das Foto. Alien-Ei? Dinosauriergehirn? Die Vermutungen sind besser als mancher Horrorfilm.
+Der richtige Name lautet *Pectinatella magnifica*. Es ist ein Moostierchen, ein kleines Wassertier, und diese Art baut gern gemeinsam.
+# Ein Klumpen, Tausende Tiere
+Die Muster auf der Oberfläche sind Gruppen von Einzeltieren, den Zooiden. Jedes hat einen eigenen winzigen Tentakelkranz und fängt damit Algen und andere vorbeitreibende Teilchen. Das Gelee darunter stellt die Kolonie selbst her. Es besteht fast nur aus Wasser. Deshalb fällt eine Kolonie an der Luft in sich zusammen und beginnt zu riechen.
+# Wie sie reist
+Wenn das Wasser abkühlt, stirbt die Kolonie. Zurück bleiben kleine harte Scheiben mit Häkchen am Rand, die Statoblasten. Sie überstehen die Kälte, haften an Federn und Booten und bilden im Frühjahr neue Kolonien. Die Art stammt aus dem Osten Nordamerikas und lebt heute auch in Teilen Europas und Asiens.
+# Muss man sich Sorgen machen?
+Nein. Sie sticht nicht und ist kein Zeichen für vergiftetes Wasser. Große Kolonien können Rohre und Gitter verstopfen, was vor allem jene ärgert, die sie warten. Wenn du eine findest, mach ein Foto und lass sie im Wasser.
+== otzi-new-face
+Ötzi sah nicht aus wie sein Porträt|Der bärtige, langhaarige Mann aus dem Eis ist berühmt. Sein Genom beschreibt jemand anderen.
+Fast alle stellen sich Ötzi gleich vor: helle, wettergegerbte Haut, wirres Haar, dichter Bart. Dieses Gesicht stammt aus einer Museumsrekonstruktion, die für ihre Zeit sorgfältig gemacht war.
+2023 veröffentlichte ein Team eine viel vollständigere Auswertung seines Genoms. Sie deutet auf dunklere Haut hin, als Südeuropäer sie heute haben, und auf eine hohe Wahrscheinlichkeit für eine Glatze. Der dunkle Ton der Mumie, lange dem Eis zugeschrieben, könnte dem lebenden Mann näher sein als gedacht.
+# Eine Familie von weit her
+Dieselbe Studie ergab, dass über 90 % seiner Abstammung auf frühe Ackerbauern mit Wurzeln in Anatolien zurückgehen, in der heutigen Türkei. Das ist ungewöhnlich viel für einen Europäer seiner Zeit und spricht dafür, dass seine Gemeinschaft in den Alpen recht isoliert lebte.
+# Aber gut vernetzt
+Isoliert hieß nicht abgeschnitten. Das Kupfer seines Beils kam nicht aus den nahen Bergen. Seine Chemie passt zu Erz aus der südlichen Toskana, Hunderte Kilometer entfernt.
+# Und gut genährt
+In seinem Magen fanden sich noch getrocknetes Steinbock- und Hirschfleisch, Einkorn, viel Fett und Spuren von Adlerfarn, einer giftigen Pflanze. Kurz nach dieser Mahlzeit traf ihn ein Pfeil von hinten. Wer ihn abschoss und warum, ist bis heute offen.
+== pompeii-dna
+Die Mutter von Pompeji war ein Mann|Vier Menschen suchten Schutz unter einer Treppe. Wir machten sie zu einer Familie.
+In einem Haus in Pompeji starb ein Erwachsener mit einem schweren goldenen Armreif, ein Kind ganz in der Nähe. Als ihre Körper in Gips gegossen waren, schien sich die Geschichte von selbst zu schreiben: eine Mutter und ihr Sohn, zusammen bis zum Ende.
+2024 veröffentlichten Genetiker DNA aus Knochenresten, die noch in mehreren Abgüssen steckten. Der Erwachsene mit dem Armreif war ein Mann. Mit dem Kind war er nicht verwandt.
+# Die Umarmung
+Ein anderes berühmtes Paar, eng umschlungen, galt oft als zwei Schwestern oder als Mutter und Tochter. Die DNA zeigte, dass mindestens eine der beiden Personen männlich war. Was sie einander bedeuteten, verraten die Gene nicht.
+# Eine Hafenstadt
+Die Studie ergab auch, dass die Untersuchten größtenteils von jüngeren Einwanderern aus dem östlichen Mittelmeerraum abstammten. Pompeji gehörte zu einem Reich, in dem viele Menschen unterwegs waren.
+# Was das nicht beweist
+Nur wenige Personen lieferten brauchbare DNA, ein Porträt der ganzen Stadt ist das also nicht. Und zwei Menschen, die nicht verwandt waren, können sich trotzdem geliebt haben. Die Lehre ist bescheidener: Eine Pose ist keine Biografie.

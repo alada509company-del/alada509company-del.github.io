@@ -1,0 +1,79 @@
+home=Curious Wolf : étrange mais vrai
+desc=Curious Wolf raconte des histoires vraies sur les lieux et les trouvailles les plus étranges de la planète, d’un sommet gelé des Andes à un lac scellé sous la glace de l’Antarctique.
+vid=Vidéos
+jour=Journal
+how=Notre méthode
+skip=Aller au contenu
+intro=Des histoires vraies sur les lieux les plus étranges de la planète. Partez du sommet d’un volcan, puis descendez.
+sub=Voir la chaîne YouTube
+stops=Étapes
+surface=La surface
+latest=Dernières vidéos
+all=Toutes les vidéos sur YouTube
+jh=Dans le journal
+lh=Une meute, quatorze langues
+lp=Les mêmes histoires, adaptées pour chaque public sur sa propre chaîne. La version originale est en anglais.
+wh=Comment naît une vidéo
+wp1=Nous partons d’une question et cherchons les études publiées avant d’écrire un mot. Quand les scientifiques ne sont pas d’accord, nous le disons.
+wp2=Chaque script est écrit pour l’occasion. Les films utilisent des cartes, des images d’archives et de courts extraits d’autres créateurs, crédités à l’écran.
+wl=Lire toute la méthode
+cred=Crédits photo
+cl=Photos recadrées et redimensionnées. Toutes viennent de Wikimedia Commons.
+pd=Domaine public
+foot=Curious Wolf est une chaîne indépendante. Pour nous joindre, laissez un commentaire sous une vidéo.
+src=Sources
+watch=Voir la vidéo
+more=À lire aussi
+eng=en anglais
+langs=Langue
+s1=Trois enfants dorment au sommet d’un volcan|En 1999, des archéologues creusent une plateforme de pierre près du sommet du Llullaillaco, entre l’Argentine et le Chili. Ils y trouvent trois enfants incas, gelés depuis 500 ans et presque intacts.|Voir le documentaire, 1 h|Le volcan Llullaillaco
+s2=Un homme assassiné attend sa radio pendant 5 300 ans|Deux randonneurs croient avoir trouvé un alpiniste perdu. Ötzi portait une hache de cuivre comme celle-ci et, dans l’épaule, une pointe de flèche que personne n’a remarquée pendant dix ans.|Voir l’histoire d’Ötzi, 16 min|Réplique de la hache en cuivre d’Ötzi
+s3=On peut traverser l’Œil du Sahara sans le voir|Depuis l’espace, c’est une cible parfaite d’environ 40 km de large. Depuis le sol, voilà ce qu’on voit. Ce n’est pas un cratère de météorite, mais un dôme de roche que l’érosion a tranché.|Voir ce passage de la vidéo sur le désert|La structure de Richat vue du sol
+s4=Cette masse dans la rivière est un animal. Des milliers, même.|Au toucher, de la gelée. À l’œil, un cerveau. Pectinatella magnifica est une colonie de minuscules animaux filtreurs, chacun plus petit qu’un grain de riz.|La voir au numéro un|Des mains tiennent une colonie de Pectinatella magnifica
+s5=Pompéi a été ensevelie, puis mal comprise|La cendre et la ponce ont recouvert la ville sur parfois six mètres. Pendant des générations, on a raconté la vie de ses victimes. En 2024, leur ADN a contredit plusieurs de ces récits.|Voir le documentaire, 20 min|Un mur de Pompéi, avec le Vésuve derrière
+s6=Cinquante-neuf cercueils encore scellés|En 2020, près de la plus vieille pyramide d’Égypte, des archéologues descendent dans des puits creusés sous le sable. Des cercueils peints y sont empilés dans le noir. Personne ne les avait ouverts depuis 2 500 ans.|Voir le documentaire, 19 min|La pyramide à degrés de Djéser, à Saqqarah
+s7=La plus belle salle qui puisse vous tuer|Cherchez la personne. Dans la mine de Naica, des cristaux de gypse longs comme un bus ont poussé dans un air à 58 °C, presque saturé d’humidité. Sans combinaison refroidie, on y tient quelques minutes.|Voir le chapitre sur Naica|Cristaux de gypse géants de la mine de Naica, avec une personne pour l’échelle
+s8=Le fond de la grotte la plus profonde connue|Il faut des jours pour descendre Veryovkina, dans le Caucase. En 2018, une équipe installée près du fond a dû remonter en urgence, l’eau à ses trousses.|Voir le chapitre sur Veryovkina|Un spéléologue sur corde dans un immense puits de Veryovkina
+s9=Un lac qui n’a pas vu le ciel depuis des millions d’années|Cette forme lisse, c’est le lac Vostok, vu par radar depuis l’espace. Des foreurs ont atteint son eau en 2012, à travers près de quatre kilomètres de glace antarctique.|Voir le chapitre sur le lac Vostok|Image satellite radar de la glace au-dessus du lac Vostok
+== about
+Notre méthode|Curious Wolf raconte des histoires vraies sur des lieux, des trouvailles et des phénomènes qui semblent inventés. Voici comment nous travaillons.
+# La recherche d’abord
+Un sujet ne devient une vidéo que s’il existe du solide à lire : une étude publiée, un rapport de fouilles, la page d’un musée ou d’une agence. Les sources vont dans la description de la vidéo. S’il en manque une, ou si nous nous sommes trompés, dites-le-nous en commentaire.
+# Établi, ou encore débattu
+Un mystère est plus intéressant avec ses preuves. Nous séparons ce qui est établi de ce qui se discute encore, et quand une légende a une explication ordinaire, nous la donnons.
+# Le texte et l’image
+Nous écrivons un nouveau script pour chaque vidéo. Les images mêlent cartes, schémas, photographies de musées et d’archives, et de courts extraits d’autres créateurs utilisés pour le commentaire. Chaque extrait est crédité à l’écran.
+# Où nous utilisons l’IA
+La narration et la traduction s’appuient sur des outils d’IA, tout comme certaines illustrations, dont les miniatures. Une illustration donne une ambiance. Ce n’est pas une photographie et elle ne sert jamais de preuve. Les photographies de ce site sont réelles, et leurs auteurs sont cités en bas de chaque page.
+# Quatorze langues
+L’anglais vient en premier. Les histoires sont ensuite adaptées pour treize autres chaînes, afin que chacun les entende dans la langue où il pense.
+== river-blob
+Ce qu’est vraiment la masse de la rivière|Notre titre disait « personne ne peut l’expliquer ». Les biologistes, si. Voici la réponse, sans suspense.
+Chaque été, quelqu’un sort d’un lac une boule visqueuse grosse comme un ballon et publie la photo. Œuf d’extraterrestre ? Cerveau de dinosaure ? Les hypothèses valent bien un film d’horreur.
+Son vrai nom est *Pectinatella magnifica*, la pectinatelle. C’est un bryozoaire, un petit animal aquatique, et cette espèce aime construire à plusieurs.
+# Une boule, des milliers d’animaux
+Les motifs de la surface sont des groupes d’individus appelés zoïdes. Chacun possède sa minuscule couronne de tentacules, avec laquelle il attrape les algues et les particules qui passent. La gelée, en dessous, est fabriquée par la colonie. C’est presque uniquement de l’eau : voilà pourquoi une colonie sortie du lac s’affaisse et se met à sentir mauvais.
+# Comment elle voyage
+Quand l’eau refroidit, la colonie meurt. Elle laisse de petits disques durs bordés de crochets, les statoblastes. Ils résistent au froid, s’accrochent aux plumes et aux bateaux, puis donnent de nouvelles colonies au printemps. L’espèce vient de l’est de l’Amérique du Nord et vit aujourd’hui aussi dans certaines régions d’Europe et d’Asie.
+# Faut-il s’inquiéter ?
+Non. Elle ne pique pas et n’indique pas une eau empoisonnée. Les grosses colonies peuvent boucher des tuyaux et des grilles, ce qui embête surtout ceux qui les entretiennent. Si vous en trouvez une, prenez une photo et laissez-la dans l’eau.
+== otzi-new-face
+Ötzi ne ressemblait pas à son portrait|L’homme des glaces barbu et chevelu est célèbre. Son génome décrit quelqu’un d’autre.
+Nous imaginons presque tous Ötzi de la même façon : peau claire et burinée, cheveux emmêlés, barbe épaisse. Ce visage vient d’une reconstitution de musée, un travail soigné pour son époque.
+Puis, en 2023, une équipe a publié une lecture bien plus complète de son génome. Elle indique une peau plus foncée que celle des Européens du Sud actuels, et une forte probabilité de calvitie. La teinte sombre de la momie, longtemps attribuée à la glace, serait plus proche de l’homme vivant qu’on ne le pensait.
+# Une famille venue de loin
+La même étude montre que plus de 90 % de ses ancêtres étaient des premiers agriculteurs originaires d’Anatolie, dans la Turquie actuelle. C’est beaucoup pour un Européen de son temps, et cela suggère que sa communauté alpine était assez isolée.
+# Mais bien reliée
+Isolée ne veut pas dire coupée du monde. Le cuivre de sa hache ne vient pas des montagnes voisines. Sa chimie correspond à un minerai du sud de la Toscane, à des centaines de kilomètres.
+# Et bien nourrie
+Son estomac contenait encore du bouquetin et du cerf séchés, du blé engrain, beaucoup de gras et des traces de fougère aigle, une plante toxique. Peu après ce repas, une flèche l’a touché dans le dos. Qui l’a tirée, et pourquoi ? La question reste ouverte.
+== pompeii-dna
+La mère de Pompéi était un homme|Quatre personnes s’étaient abritées sous un escalier. Nous en avons fait une famille.
+Dans une maison de Pompéi, un adulte portant un lourd bracelet d’or est mort près d’un enfant. Une fois leurs corps moulés dans le plâtre, l’histoire semblait s’écrire toute seule : une mère et son fils, ensemble jusqu’au bout.
+En 2024, des généticiens ont publié l’ADN tiré de fragments d’os encore présents dans plusieurs moulages. L’adulte au bracelet était un homme. Il n’avait aucun lien de parenté avec l’enfant.
+# L’étreinte
+Un autre couple célèbre, enlacé, était souvent décrit comme deux sœurs, ou une mère et sa fille. L’ADN montre qu’au moins l’un des deux était un homme. Ce qu’ils étaient l’un pour l’autre, les gènes ne le disent pas.
+# Une ville ouverte sur la mer
+L’étude indique aussi que les personnes testées descendaient en grande partie d’immigrés récents venus de l’est de la Méditerranée. Pompéi appartenait à un empire où l’on bougeait beaucoup.
+# Ce que cela ne prouve pas
+Seules quelques personnes ont livré un ADN exploitable : ce n’est donc pas le portrait de toute la ville. Et deux personnes sans lien de parenté ont très bien pu s’aimer. La leçon est plus modeste : une pose n’est pas une biographie.

@@ -1,0 +1,79 @@
+home=Curious Wolf: estranho, mas verdade
+desc=O Curious Wolf conta histórias reais sobre os lugares e achados mais estranhos da Terra, de um cume gelado nos Andes a um lago selado sob o gelo da Antártida.
+vid=Vídeos
+jour=Diário
+how=Como trabalhamos
+skip=Ir para o conteúdo
+intro=Histórias reais sobre os lugares mais estranhos da Terra. Comece no topo de um vulcão e continue descendo.
+sub=Ver o canal no YouTube
+stops=Etapas
+surface=A superfície
+latest=Últimos vídeos
+all=Todos os vídeos no YouTube
+jh=No diário
+lh=Uma alcateia, catorze idiomas
+lp=As mesmas histórias, adaptadas para cada público em seu próprio canal. A versão original é em inglês.
+wh=Como nasce um vídeo
+wp1=Partimos de uma pergunta e procuramos estudos publicados antes de escrever uma palavra. Quando os cientistas discordam, nós dizemos.
+wp2=Cada roteiro é escrito do zero. Os vídeos usam mapas, imagens de arquivo e trechos curtos de outros criadores, creditados na tela.
+wl=Ler o método completo
+cred=Créditos das fotos
+cl=Fotos recortadas e redimensionadas. Todas vêm do Wikimedia Commons.
+pd=Domínio público
+foot=O Curious Wolf é um canal independente. Para falar conosco, deixe um comentário em qualquer vídeo.
+src=Fontes
+watch=Ver o vídeo
+more=Mais do diário
+eng=em inglês
+langs=Idioma
+s1=Três crianças dormem no topo de um vulcão|Em 1999, arqueólogos escavaram uma plataforma de pedra perto do cume do Llullaillaco, entre a Argentina e o Chile. Encontraram três crianças incas, congeladas havia 500 anos e quase intactas.|Ver o documentário, 1 h|O vulcão Llullaillaco
+s2=Uma vítima de assassinato espera 5.300 anos por um raio X|Dois caminhantes pensaram ter achado um alpinista perdido. Ötzi levava um machado de cobre como este e, no ombro, uma ponta de flecha de sílex que ninguém notou por dez anos.|Ver a história de Ötzi, 16 min|Réplica do machado de cobre de Ötzi
+s3=Você poderia atravessar o Olho do Saara sem vê-lo|Do espaço, é um alvo perfeito com cerca de 40 km de largura. Do chão, a vista é esta. Não é uma cratera de impacto, e sim um domo de rocha que a erosão cortou rente.|Ver esta parte do vídeo do deserto|A estrutura de Richat vista do chão
+s4=A massa no rio é um animal. Milhares, na verdade.|Ao toque, parece gelatina; à vista, um cérebro. Pectinatella magnifica é uma colônia de minúsculos animais filtradores, cada um menor que um grão de arroz.|Ver no número um|Mãos seguram uma colônia de Pectinatella magnifica
+s5=Pompeia foi soterrada e depois mal compreendida|Cinzas e pedra-pomes cobriram a cidade com até seis metros de espessura. Por gerações, contamos histórias sobre suas vítimas. Em 2024, o DNA contrariou várias delas.|Ver o documentário, 20 min|Um muro de Pompeia com o Vesúvio ao fundo
+s6=Cinquenta e nove caixões ainda selados|Em 2020, perto da pirâmide mais antiga do Egito, arqueólogos desceram por poços abertos na areia e acharam caixões pintados, empilhados no escuro. Ninguém os abria havia 2.500 anos.|Ver o documentário, 19 min|A pirâmide de degraus de Djoser, em Saqqara
+s7=A sala mais bonita que pode matar você|Procure a pessoa. Na mina de Naica, cristais de gesso cresceram até o comprimento de um ônibus, num ar a 58 °C e com quase 100% de umidade. Sem um traje refrigerado, você tem poucos minutos.|Ver o capítulo de Naica|Cristais gigantes de gesso na mina de Naica, com uma pessoa como escala
+s8=O fundo da caverna mais profunda conhecida|São necessários dias para descer Veryovkina, no Cáucaso. Em 2018, uma equipe acampada perto do fundo teve de escalar para salvar a vida enquanto a água subia atrás dela.|Ver o capítulo de Veryovkina|Um espeleólogo na corda em um enorme poço de Veryovkina
+s9=Um lago que não vê o céu há milhões de anos|Essa forma lisa é o lago Vostok, visto por radar do espaço. Os perfuradores alcançaram sua água em 2012, através de quase quatro quilômetros de gelo antártico.|Ver o capítulo do lago Vostok|Imagem de radar por satélite do gelo sobre o lago Vostok
+== about
+Como trabalhamos|O Curious Wolf conta histórias reais sobre lugares, achados e fenômenos que parecem inventados. É assim que fazemos.
+# Primeiro, a pesquisa
+Um tema só vira vídeo quando há algo sólido para ler: um estudo publicado, um relatório de escavação, a página de um museu ou de uma agência. As fontes ficam na descrição do vídeo. Se faltar alguma, ou se erramos, conte nos comentários.
+# O que se sabe e o que ainda se discute
+Um mistério é mais interessante com suas provas. Separamos o que está estabelecido do que continua em debate e, quando uma lenda tem uma explicação comum, nós a damos.
+# Roteiro e imagem
+Escrevemos um roteiro novo para cada vídeo. As imagens combinam mapas, esquemas, fotografias de museus e arquivos, e trechos curtos de outros criadores usados como comentário. Cada trecho é creditado na tela.
+# Onde usamos IA
+A narração e a tradução contam com ferramentas de IA, assim como algumas ilustrações, incluindo as miniaturas. Uma ilustração cria um clima. Não é uma fotografia e nunca vale como prova. As fotografias deste site são reais, e seus autores aparecem no fim de cada página.
+# Catorze idiomas
+O inglês vem primeiro. Depois, as histórias são adaptadas para outros treze canais, para que cada pessoa as ouça no idioma em que pensa.
+== river-blob
+O que é de verdade a massa do rio|Demos ao vídeo o título “ninguém consegue explicar”. Os biólogos conseguem. Aqui está a resposta, sem suspense.
+Todo verão, alguém tira de um lago uma bola viscosa do tamanho de uma bola de futebol e publica a foto. Ovo de alienígena? Cérebro de dinossauro? Os palpites são melhores que muito filme de terror.
+O nome verdadeiro é *Pectinatella magnifica*. É um briozoário, um pequeno animal aquático, e esta espécie gosta de construir em grupo.
+# Uma bola, milhares de animais
+Os desenhos na superfície são grupos de indivíduos chamados zooides. Cada um tem sua própria coroa minúscula de tentáculos, com a qual captura algas e outras partículas que passam. A gelatina embaixo é produzida pela própria colônia. É quase só água, e por isso uma colônia fora do lago murcha e começa a cheirar mal.
+# Como ela viaja
+Quando a água esfria, a colônia morre. Ela deixa pequenos discos duros com ganchos na borda, os estatoblastos. Eles resistem ao frio, grudam em penas e barcos e formam novas colônias na primavera. A espécie vem do leste da América do Norte e hoje também vive em partes da Europa e da Ásia.
+# É preciso se preocupar?
+Não. Ela não queima nem indica água envenenada. Colônias grandes podem entupir canos e grades, um problema sobretudo para quem cuida deles. Se encontrar uma, tire uma foto e deixe-a na água.
+== otzi-new-face
+Ötzi não se parecia com seu retrato|O Homem do Gelo barbudo e cabeludo é famoso. Seu genoma descreve outra pessoa.
+Quase todos imaginamos Ötzi do mesmo jeito: pele clara e castigada, cabelo emaranhado, barba espessa. Esse rosto vem de uma reconstrução de museu, um trabalho cuidadoso para a época.
+Em 2023, uma equipe publicou uma leitura muito mais completa de seu genoma. Ela indicava uma pele mais escura que a dos europeus do sul de hoje e uma grande probabilidade de calvície. O tom escuro da múmia, por muito tempo atribuído ao gelo, talvez esteja mais próximo do homem vivo do que pensávamos.
+# Uma família de longe
+O mesmo estudo mostrou que mais de 90% de sua ascendência vinha dos primeiros agricultores com raízes na Anatólia, na atual Turquia. É muito para um europeu de seu tempo e sugere que sua comunidade nos Alpes era bastante isolada.
+# Mas bem conectada
+Isolada não quer dizer cortada do mundo. O cobre do machado não vinha das montanhas próximas. Sua química corresponde a minério do sul da Toscana, a centenas de quilômetros.
+# E bem alimentada
+Seu estômago ainda guardava carne seca de íbex e veado, trigo einkorn, muita gordura e vestígios de samambaia-do-campo, uma planta tóxica. Pouco depois dessa refeição, uma flecha o atingiu pelas costas. Quem a disparou, e por quê, ainda é uma pergunta em aberto.
+== pompeii-dna
+A mãe de Pompeia era um homem|Quatro pessoas se abrigaram sob uma escada. Nós as transformamos em uma família.
+Em uma casa de Pompeia, um adulto com um pesado bracelete de ouro morreu com uma criança por perto. Quando os corpos foram moldados em gesso, a história pareceu se escrever sozinha: mãe e filho, juntos até o fim.
+Em 2024, geneticistas publicaram o DNA obtido de fragmentos de osso ainda presentes em vários moldes. O adulto do bracelete era um homem. Não tinha parentesco com a criança.
+# O abraço
+Outro par famoso, abraçado, costumava ser descrito como duas irmãs, ou como mãe e filha. O DNA mostrou que pelo menos uma das duas pessoas era um homem. O que eram um para o outro, os genes não dizem.
+# Uma cidade portuária
+O estudo também mostrou que as pessoas testadas descendiam em grande parte de imigrantes recentes do Mediterrâneo oriental. Pompeia fazia parte de um império de muita circulação.
+# O que isso não prova
+Só algumas pessoas forneceram DNA utilizável, então este não é um retrato da cidade inteira. E duas pessoas sem parentesco podem muito bem ter se amado. A lição é mais modesta: uma pose não é uma biografia.

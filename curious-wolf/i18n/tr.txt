@@ -1,0 +1,79 @@
+home=Curious Wolf: tuhaf ama gerçek
+desc=Curious Wolf, And Dağları’nda donmuş bir zirveden Antarktika buzunun altındaki bir göle kadar, dünyanın en tuhaf yerlerinin ve buluntularının gerçek hikâyelerini anlatıyor.
+vid=Videolar
+jour=Günlük
+how=Nasıl çalışıyoruz
+skip=İçeriğe geç
+intro=Dünyanın en tuhaf yerlerinden gerçek hikâyeler. Bir yanardağın zirvesinden başla ve aşağı inmeye devam et.
+sub=YouTube kanalını izle
+stops=Duraklar
+surface=Yüzey
+latest=Son videolar
+all=YouTube’daki tüm videolar
+jh=Günlükten
+lh=Tek sürü, on dört dil
+lp=Aynı hikâyeler, her izleyici için kendi kanalında uyarlanıyor. Özgün sürüm İngilizcedir.
+wh=Bir video nasıl ortaya çıkıyor
+wp1=Bir soruyla başlıyor, tek kelime yazmadan önce yayımlanmış araştırmaları arıyoruz. Bilim insanları anlaşamıyorsa bunu söylüyoruz.
+wp2=Her metin sıfırdan yazılıyor. Videolarda haritalar, arşiv görüntüleri ve başka içerik üreticilerinden, ekranda adı belirtilen kısa kesitler var.
+wl=Yöntemin tamamını oku
+cred=Fotoğraf künyeleri
+cl=Fotoğraflar kırpıldı ve yeniden boyutlandırıldı. Hepsi Wikimedia Commons’tan alındı.
+pd=Kamu malı
+foot=Curious Wolf bağımsız bir kanaldır. Bize ulaşmak için herhangi bir videonun altına yorum bırakabilirsin.
+src=Kaynaklar
+watch=Videoyu izle
+more=Günlükten diğer yazılar
+eng=İngilizce
+langs=Dil
+s1=Üç çocuk bir yanardağın zirvesinde uyuyor|1999’da arkeologlar, Arjantin ile Şili arasındaki Llullaillaco’nun zirvesine yakın taş bir platformu kazdı. 500 yıldır donmuş hâlde, neredeyse hiç bozulmamış üç İnka çocuğu buldular.|Belgeseli izle, 1 sa.|Llullaillaco Yanardağı
+s2=Bir cinayet kurbanı röntgen için 5.300 yıl bekliyor|İki yürüyüşçü kayıp bir dağcı bulduklarını sandı. Ötzi’nin yanında buna benzer bir bakır balta, omzunda ise on yıl boyunca kimsenin fark etmediği çakmaktaşından bir ok ucu vardı.|Ötzi’nin hikâyesini izle, 16 dk.|Ötzi’nin bakır baltasının kopyası
+s3=Sahra’nın Gözü’nü görmeden içinden geçebilirsin|Uzaydan bakınca yaklaşık 40 km genişliğinde kusursuz bir hedef tahtası. Yerden bakınca böyle görünüyor. Çarpma krateri değil, erozyonun düz kestiği bir kaya kubbesi.|Çöl videosunun bu bölümünü izle|Richat Yapısı’nın yerden görünümü
+s4=Nehirdeki kütle bir hayvan. Aslında binlercesi.|Dokununca jöle, bakınca beyin gibi. Pectinatella magnifica, her biri pirinç tanesinden küçük, suyu süzerek beslenen minik hayvanların kolonisi.|Bir numarada izle|Bir Pectinatella magnifica kolonisini tutan eller
+s5=Pompeii önce gömüldü, sonra yanlış anlaşıldı|Kül ve süngertaşı kenti yer yer altı metre kalınlığında örttü. Kuşaklar boyunca kurbanları hakkında hikâyeler anlattık. 2024’te DNA’ları bunların birkaçını yalanladı.|Belgeseli izle, 20 dk.|Pompeii’de bir duvar, arkada Vezüv
+s6=Elli dokuz tabut, hâlâ mühürlü|2020’de arkeologlar, Mısır’ın en eski piramidinin yakınında kumun altındaki kuyulara indi ve karanlıkta üst üste dizilmiş boyalı tabutlar buldu. 2.500 yıldır kimse onları açmamıştı.|Belgeseli izle, 19 dk.|Sakkara’daki Zoser Basamaklı Piramidi
+s7=Seni öldürebilecek en güzel oda|İnsanı bul. Naica madeninde alçıtaşı kristalleri, 58 °C sıcaklıkta ve %100’e yakın nemde bir otobüs boyuna ulaştı. Soğutmalı giysi olmadan yalnızca birkaç dakikan var.|Naica bölümünü izle|Naica madenindeki dev alçıtaşı kristalleri ve ölçek için bir insan
+s8=Bilinen en derin mağaranın dibi|Kafkasya’daki Veryovkina’nın dibine inmek günler sürüyor. 2018’de dibe yakın kamp kuran bir ekip, arkalarından yükselen sudan kurtulmak için canı pahasına tırmandı.|Veryovkina bölümünü izle|Veryovkina Mağarası’nın dev bir kuyusunda ipe asılı bir mağaracı
+s9=Milyonlarca yıldır gökyüzünü görmeyen göl|Bu pürüzsüz şekil, uzaydan radarla görülen Vostok Gölü. Sondajcılar 2012’de neredeyse dört kilometrelik Antarktika buzunu geçerek suyuna ulaştı.|Vostok Gölü bölümünü izle|Vostok Gölü’nün üzerindeki buzun radar uydu görüntüsü
+== about
+Nasıl çalışıyoruz|Curious Wolf, uydurma gibi gelen yerlerin, buluntuların ve olayların gerçek hikâyelerini anlatır. İşte yöntemimiz.
+# Önce araştırma
+Bir konu ancak okunacak sağlam bir şey varsa videoya dönüşür: yayımlanmış bir çalışma, bir kazı raporu, bir müzenin ya da kurumun sayfası. Kaynaklar video açıklamasında yer alır. Biri eksikse ya da yanıldıysak yorumlarda bize yaz.
+# Bilinen ve hâlâ tartışılan
+Gizemler kanıtlarıyla birlikte daha ilginçtir. Kesinleşmiş olanı hâlâ tartışılandan ayırırız. Bir efsanenin sıradan bir açıklaması varsa onu da veririz.
+# Metin ve görüntü
+Her video için yeni bir metin yazarız. Görüntülerde haritalar, şemalar, müze ve arşiv fotoğrafları ile başka içerik üreticilerinden yorum amacıyla kullanılan kısa kesitler bir araya gelir. Her kesitin kaynağı ekranda belirtilir.
+# Yapay zekâyı nerede kullanıyoruz
+Seslendirme ve çeviride yapay zekâ araçlarından yararlanıyoruz. Küçük resimler dâhil bazı çizimler de böyle hazırlanıyor. Bir çizim atmosfer yaratır. Fotoğraf değildir ve asla kanıt sayılmaz. Bu sitedeki fotoğraflar gerçektir, çekenlerin adları her sayfanın altında yer alır.
+# On dört dil
+Önce İngilizcesi hazırlanır. Ardından hikâyeler, herkes düşündüğü dilde dinleyebilsin diye on üç kanala daha uyarlanır.
+== river-blob
+Nehirdeki kütle aslında ne|Videoya “kimse açıklayamıyor” başlığını koyduk. Biyologlar açıklayabiliyor. İşte cevap, merakta bırakmadan.
+Her yaz biri gölden futbol topu büyüklüğünde, sümüksü bir kütle çıkarıp fotoğrafını paylaşıyor. Uzaylı yumurtası mı? Dinozor beyni mi? Tahminler çoğu korku filminden iyi.
+Gerçek adı *Pectinatella magnifica*. Bu bir yosun hayvanı, yani küçük bir su canlısı ve bu tür birlikte inşa etmeyi seviyor.
+# Tek kütle, binlerce hayvan
+Yüzeydeki desenler, zooit denen bireylerin oluşturduğu gruplardır. Her birinin minicik bir dokunaç tacı vardır ve bununla yanından geçen algleri ve başka parçacıkları yakalar. Alttaki jöleyi koloni kendisi üretir. Neredeyse tamamı sudur, bu yüzden sudan çıkarılan koloni çöker ve kokmaya başlar.
+# Nasıl yolculuk ediyor
+Su soğuyunca koloni ölür. Geriye kenarları kancalı, küçük ve sert diskler bırakır: statoblastlar. Bunlar soğuğa dayanır, tüylere ve teknelere tutunur, ilkbaharda yeni koloniler oluşturur. Tür, Kuzey Amerika’nın doğusundan gelir ve bugün Avrupa ile Asya’nın bazı bölgelerinde de yaşar.
+# Endişelenmeli mi?
+Hayır. Sokmaz ve suyun zehirli olduğunu göstermez. Büyük koloniler boruları ve ızgaraları tıkayabilir. Bu daha çok bakımlarını yapanların sorunudur. Bir tane bulursan fotoğrafını çek ve suda bırak.
+== otzi-new-face
+Ötzi portresine benzemiyordu|Sakallı, uzun saçlı Buz Adam ünlü. Genomu ise başka birini anlatıyor.
+Çoğumuz Ötzi’yi aynı şekilde hayal ederiz: yıpranmış açık bir ten, dolaşık saçlar, gür sakal. Bu yüz bir müze canlandırmasından geliyor ve zamanı için özenli bir çalışmaydı.
+2023’te bir ekip, genomunun çok daha eksiksiz bir okumasını yayımladı. Sonuçlar bugünkü Güney Avrupalılardan daha koyu bir tene ve yüksek bir kellik olasılığına işaret ediyordu. Mumyanın uzun süre buza bağlanan koyu rengi, yaşayan adama sandığımızdan daha yakın olabilir.
+# Uzaktan gelen bir aile
+Aynı çalışma, atalarının %90’dan fazlasının kökleri bugünkü Türkiye’de, Anadolu’da olan ilk çiftçilere dayandığını buldu. Bu, dönemin bir Avrupalısı için alışılmadık ölçüde yüksek ve Alpler’deki topluluğunun oldukça yalıtılmış olduğunu düşündürüyor.
+# Ama bağlantıları güçlü
+Yalıtılmış olmak dünyadan kopuk olmak demek değildi. Baltasındaki bakır yakındaki dağlardan gelmiyordu. Kimyası, yüzlerce kilometre uzaktaki Güney Toskana cevheriyle eşleşiyor.
+# Ve iyi beslenmiş
+Midesinde hâlâ kurutulmuş dağ keçisi ve geyik eti, siyez buğdayı, bol yağ ve zehirli bir bitki olan kartal eğreltisinin izleri vardı. Bu öğünden kısa süre sonra bir ok onu arkadan vurdu. Oku kimin, neden attığı hâlâ bilinmiyor.
+== pompeii-dna
+Pompeii’nin annesi bir erkekti|Dört kişi bir merdivenin altına sığındı. Biz onları bir aileye dönüştürdük.
+Pompeii’deki bir evde, ağır bir altın bilezik takan bir yetişkin, yakınında bir çocukla birlikte öldü. Bedenleri alçıyla kalıba alınınca hikâye kendi kendini yazmış gibiydi: sona kadar birlikte bir anne ve oğlu.
+2024’te genetikçiler, birkaç kalıbın içinde kalmış kemik parçalarından elde ettikleri DNA’yı yayımladı. Bilezikli yetişkin bir erkekti. Çocukla akrabalığı yoktu.
+# Kucaklaşma
+Birbirine sarılmış ünlü bir başka çift, çoğu zaman iki kız kardeş ya da anne kız olarak anlatılırdı. DNA, ikisinden en az birinin erkek olduğunu gösterdi. Birbirleri için ne ifade ettiklerini genler söyleyemiyor.
+# Bir liman kenti
+Çalışma, incelenen kişilerin büyük ölçüde Doğu Akdeniz’den yakın zamanda gelmiş göçmenlerin soyundan olduğunu da gösterdi. Pompeii, insanların çok hareket ettiği bir imparatorluğun parçasıydı.
+# Bu neyi kanıtlamıyor
+Yalnızca birkaç kişiden kullanılabilir DNA elde edildi, yani bu bütün kentin portresi değil. Akraba olmayan iki insan da birbirini sevmiş olabilir. Çıkan ders daha mütevazı: bir duruş, bir yaşam öyküsü değildir.

@@ -1,0 +1,79 @@
+home=Curious Wolf: dziwne, ale prawdziwe
+desc=Curious Wolf opowiada prawdziwe historie o najdziwniejszych miejscach i znaleziskach na Ziemi, od zamarzniętego szczytu w Andach po jezioro zamknięte pod lodem Antarktydy.
+vid=Filmy
+jour=Dziennik
+how=Jak pracujemy
+skip=Przejdź do treści
+intro=Prawdziwe historie o najdziwniejszych miejscach na Ziemi. Zacznij na szczycie wulkanu i schodź coraz niżej.
+sub=Zobacz kanał na YouTube
+stops=Przystanki
+surface=Powierzchnia
+latest=Najnowsze filmy
+all=Wszystkie filmy na YouTube
+jh=Z dziennika
+lh=Jedna wataha, czternaście języków
+lp=Te same historie, dostosowane do każdej publiczności na osobnym kanale. Oryginał powstaje po angielsku.
+wh=Jak powstaje film
+wp1=Zaczynamy od pytania i szukamy opublikowanych badań, zanim napiszemy choć słowo. Jeśli naukowcy się nie zgadzają, mówimy o tym.
+wp2=Każdy scenariusz piszemy od zera. W filmach są mapy, materiały archiwalne i krótkie fragmenty innych twórców, podpisane na ekranie.
+wl=Przeczytaj o całej metodzie
+cred=Autorzy zdjęć
+cl=Zdjęcia przycięte i przeskalowane. Wszystkie pochodzą z Wikimedia Commons.
+pd=Domena publiczna
+foot=Curious Wolf to niezależny kanał. Aby się z nami skontaktować, zostaw komentarz pod dowolnym filmem.
+src=Źródła
+watch=Obejrzyj film
+more=Więcej z dziennika
+eng=po angielsku
+langs=Język
+s1=Troje dzieci śpi na szczycie wulkanu|W 1999 roku archeolodzy rozkopali kamienną platformę w pobliżu szczytu Llullaillaco, między Argentyną a Chile. Znaleźli troje inkaskich dzieci, zamarzniętych od 500 lat i niemal nietkniętych przez czas.|Obejrzyj dokument, 1 godz.|Wulkan Llullaillaco
+s2=Ofiara morderstwa czeka 5300 lat na prześwietlenie|Dwoje turystów sądziło, że znalazło zaginionego alpinistę. Ötzi miał przy sobie miedziany topór, taki jak ten, a w barku krzemienny grot strzały, którego przez dziesięć lat nikt nie zauważył.|Obejrzyj historię Ötziego, 16 min|Replika miedzianego topora Ötziego
+s3=Można przejść przez Oko Sahary i go nie zobaczyć|Z kosmosu to idealna tarcza o szerokości około 40 km. Z ziemi wygląda tak. To nie krater uderzeniowy, lecz skalna kopuła, którą erozja ścięła na płasko.|Obejrzyj ten fragment filmu o pustyni|Struktura Richat widziana z ziemi
+s4=Ta bryła w rzece to zwierzę. A właściwie tysiące zwierząt.|W dotyku jak galareta, z wyglądu jak mózg. Pectinatella magnifica to kolonia maleńkich filtratorów, z których każdy jest mniejszy od ziarnka ryżu.|Zobacz ją na pierwszym miejscu|Dłonie trzymające kolonię Pectinatella magnifica
+s5=Pompeje zasypano, a potem źle zrozumiano|Popiół i pumeks przykryły miasto warstwą sięgającą sześciu metrów. Przez pokolenia opowiadaliśmy historie o jego ofiarach. W 2024 roku DNA zaprzeczyło kilku z nich.|Obejrzyj dokument, 20 min|Mur w Pompejach, w tle Wezuwiusz
+s6=Pięćdziesiąt dziewięć trumien, wciąż zapieczętowanych|W 2020 roku, niedaleko najstarszej piramidy Egiptu, archeolodzy zeszli do szybów pod piaskiem i znaleźli malowane trumny, ułożone jedna na drugiej w ciemności. Od 2500 lat nikt ich nie otwierał.|Obejrzyj dokument, 19 min|Piramida schodkowa Dżesera w Sakkarze
+s7=Najpiękniejsza sala, która może cię zabić|Poszukaj człowieka. W kopalni Naica kryształy gipsu urosły do długości autobusu, w powietrzu o temperaturze 58°C i wilgotności bliskiej 100%. Bez chłodzonego kombinezonu masz tylko kilka minut.|Obejrzyj rozdział o Naica|Gigantyczne kryształy gipsu w kopalni Naica, z człowiekiem dla skali
+s8=Dno najgłębszej znanej jaskini|Zejście w głąb Wieriowkiny na Kaukazie trwa kilka dni. W 2018 roku zespół obozujący blisko dna musiał wspinać się, by ratować życie, gdy za nim podnosiła się woda.|Obejrzyj rozdział o Wieriowkinie|Grotołaz na linie w ogromnej studni jaskini Wieriowkina
+s9=Jezioro, które od milionów lat nie widziało nieba|Ten gładki kształt to jezioro Wostok, widziane przez radar z kosmosu. W 2012 roku wiertnicy dotarli do jego wody przez niemal cztery kilometry antarktycznego lodu.|Obejrzyj rozdział o jeziorze Wostok|Radarowe zdjęcie satelitarne lodu nad jeziorem Wostok
+== about
+Jak pracujemy|Curious Wolf opowiada prawdziwe historie o miejscach, znaleziskach i zjawiskach, które brzmią jak zmyślone. Oto jak to robimy.
+# Najpierw badania
+Temat staje się filmem dopiero wtedy, gdy jest coś solidnego do przeczytania: opublikowane badanie, raport z wykopalisk, strona muzeum lub agencji. Źródła podajemy w opisie filmu. Jeśli jakiegoś brakuje albo się pomyliliśmy, napisz nam w komentarzu.
+# Wiadome czy wciąż sporne
+Zagadka jest ciekawsza, gdy zna się dowody. Oddzielamy to, co ustalone, od tego, o co wciąż toczy się spór. Gdy legenda ma zwyczajne wyjaśnienie, podajemy je.
+# Tekst i obraz
+Do każdego filmu piszemy nowy scenariusz. Obrazy łączą mapy, schematy, zdjęcia z muzeów i archiwów oraz krótkie fragmenty innych twórców, użyte jako komentarz. Każdy fragment jest podpisany na ekranie.
+# Gdzie korzystamy z AI
+Narracja i tłumaczenie powstają z pomocą narzędzi AI, podobnie jak niektóre ilustracje, w tym miniatury. Ilustracja buduje nastrój. Nie jest fotografią i nigdy nie stanowi dowodu. Zdjęcia na tej stronie są prawdziwe, a ich autorzy są wymienieni na dole każdej podstrony.
+# Czternaście języków
+Najpierw powstaje wersja angielska. Potem dostosowujemy historie do trzynastu innych kanałów, aby każdy mógł słuchać ich w języku, w którym myśli.
+== river-blob
+Czym naprawdę jest bryła z rzeki|Zatytułowaliśmy film „nikt nie potrafi tego wyjaśnić”. Biolodzy potrafią. Oto odpowiedź, bez trzymania w napięciu.
+Każdego lata ktoś wyciąga z jeziora śliską bryłę wielkości piłki i publikuje zdjęcie. Jajo kosmity? Mózg dinozaura? Domysły są lepsze niż niejeden horror.
+Prawdziwa nazwa to *Pectinatella magnifica*. To mszywioł, małe zwierzę wodne, a ten gatunek lubi budować wspólnie.
+# Jedna bryła, tysiące zwierząt
+Wzory na powierzchni to grupy osobników zwanych zooidami. Każdy ma własny maleńki wieniec czułków, którym łapie glony i inne przepływające cząstki. Galaretę pod spodem wytwarza sama kolonia. To prawie wyłącznie woda, dlatego kolonia wyjęta z jeziora zapada się i zaczyna brzydko pachnieć.
+# Jak podróżuje
+Gdy woda się ochładza, kolonia umiera. Zostawia małe twarde krążki z haczykami na brzegach, czyli statoblasty. Znoszą zimno, czepiają się piór i łodzi, a wiosną tworzą nowe kolonie. Gatunek pochodzi ze wschodniej części Ameryki Północnej, a dziś żyje także w niektórych rejonach Europy i Azji.
+# Czy jest się czego bać?
+Nie. Nie parzy i nie świadczy o zatruciu wody. Duże kolonie mogą zatykać rury i kraty, co jest kłopotem głównie dla tych, którzy się nimi opiekują. Jeśli znajdziesz taką kolonię, zrób zdjęcie i zostaw ją w wodzie.
+== otzi-new-face
+Ötzi nie wyglądał jak na portrecie|Brodaty, długowłosy człowiek lodu jest sławny. Jego genom opisuje kogoś innego.
+Większość z nas wyobraża sobie Ötziego tak samo: jasna, ogorzała skóra, splątane włosy, gęsta broda. Ta twarz pochodzi z muzealnej rekonstrukcji, starannej jak na swoje czasy.
+W 2023 roku zespół naukowców opublikował znacznie pełniejszy odczyt jego genomu. Wskazuje on na skórę ciemniejszą niż u dzisiejszych mieszkańców południowej Europy i na duże prawdopodobieństwo łysiny. Ciemny kolor mumii, długo przypisywany działaniu lodu, może być bliższy żywemu człowiekowi, niż sądziliśmy.
+# Rodzina z daleka
+To samo badanie wykazało, że ponad 90% jego przodków wywodziło się od pierwszych rolników z Anatolii, w dzisiejszej Turcji. To wyjątkowo dużo jak na Europejczyka z tamtych czasów i sugeruje, że jego alpejska społeczność była dość odizolowana.
+# Ale z kontaktami
+Odizolowana nie znaczy odcięta. Miedź z jego topora nie pochodziła z pobliskich gór. Jej skład odpowiada rudzie z południowej Toskanii, odległej o setki kilometrów.
+# I dobrze odżywiona
+W jego żołądku zachowało się suszone mięso koziorożca i jelenia, pszenica samopsza, dużo tłuszczu i ślady orlicy, trującej paproci. Niedługo po tym posiłku trafiła go od tyłu strzała. Kto ją wypuścił i dlaczego, wciąż nie wiadomo.
+== pompeii-dna
+Matka z Pompejów była mężczyzną|Cztery osoby schroniły się pod schodami. My zrobiliśmy z nich rodzinę.
+W jednym z domów w Pompejach zginęła dorosła osoba z ciężką złotą bransoletą, a tuż obok dziecko. Gdy ich ciała odlano w gipsie, historia zdawała się pisać sama: matka i syn, razem do końca.
+W 2024 roku genetycy opublikowali DNA uzyskane z fragmentów kości, które wciąż tkwiły w kilku odlewach. Osoba z bransoletą była mężczyzną. Nie była spokrewniona z dzieckiem.
+# Uścisk
+Inną słynną parę, splecioną w objęciach, często opisywano jako dwie siostry albo matkę i córkę. DNA pokazało, że co najmniej jedna z tych osób była mężczyzną. Kim dla siebie byli, geny nie powiedzą.
+# Miasto portowe
+Badanie wykazało też, że przebadane osoby w dużej mierze pochodziły od niedawnych przybyszów ze wschodniej części Morza Śródziemnego. Pompeje należały do imperium, w którym ludzie często się przemieszczali.
+# Czego to nie dowodzi
+Tylko kilka osób dostarczyło użytecznego DNA, więc nie jest to portret całego miasta. A dwie niespokrewnione osoby także mogły się kochać. Wniosek jest skromniejszy: poza to nie biografia.

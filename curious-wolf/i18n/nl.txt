@@ -1,0 +1,79 @@
+home=Curious Wolf: vreemd maar waar
+desc=Curious Wolf vertelt waargebeurde verhalen over de vreemdste plekken en vondsten op aarde, van een bevroren top in de Andes tot een meer onder het ijs van Antarctica.
+vid=Video’s
+jour=Journaal
+how=Zo werken we
+skip=Naar de inhoud
+intro=Ware verhalen over de vreemdste plekken op aarde. Begin op de top van een vulkaan en blijf dalen.
+sub=Bekijk het YouTube-kanaal
+stops=Haltes
+surface=De oppervlakte
+latest=Nieuwste video’s
+all=Alle video’s op YouTube
+jh=Uit het journaal
+lh=Eén roedel, veertien talen
+lp=Dezelfde verhalen, voor elk publiek bewerkt op een eigen kanaal. Het origineel is in het Engels.
+wh=Hoe een video ontstaat
+wp1=We beginnen met een vraag en zoeken gepubliceerd onderzoek voordat we een woord schrijven. Als wetenschappers het oneens zijn, zeggen we dat.
+wp2=Elk script wordt vanaf nul geschreven. De video’s gebruiken kaarten, archiefbeelden en korte fragmenten van andere makers, met vermelding in beeld.
+wl=Lees de hele werkwijze
+cred=Fotoverantwoording
+cl=Foto’s bijgesneden en verkleind of vergroot. Ze komen allemaal van Wikimedia Commons.
+pd=Publiek domein
+foot=Curious Wolf is een onafhankelijk kanaal. Wil je ons bereiken, laat dan een reactie achter onder een video.
+src=Bronnen
+watch=Bekijk de video
+more=Meer uit het journaal
+eng=in het Engels
+langs=Taal
+s1=Drie kinderen slapen op de top van een vulkaan|In 1999 groeven archeologen in een stenen platform vlak bij de top van de Llullaillaco, tussen Argentinië en Chili. Ze vonden drie Incakinderen, 500 jaar bevroren en bijna ongeschonden.|Bekijk de documentaire, 1 uur|De vulkaan Llullaillaco
+s2=Een moordslachtoffer wacht 5300 jaar op een röntgenfoto|Twee wandelaars dachten een vermiste bergbeklimmer te hebben gevonden. Ötzi droeg een koperen bijl zoals deze, en in zijn schouder een vuurstenen pijlpunt die tien jaar lang niemand opmerkte.|Bekijk het verhaal van Ötzi, 16 min.|Replica van de koperen bijl van Ötzi
+s3=Je kunt het Oog van de Sahara oversteken zonder het te zien|Vanuit de ruimte is het een perfecte schietschijf van zo’n 40 km breed. Vanaf de grond ziet het er zo uit. Het is geen inslagkrater, maar een koepel van gesteente die door erosie is afgevlakt.|Bekijk dit deel van de woestijnvideo|De Richatstructuur vanaf de grond gezien
+s4=De klomp in de rivier is een dier. Duizenden, eigenlijk.|Het voelt als gelei en lijkt op een brein. Pectinatella magnifica is een kolonie van piepkleine filteraars, elk kleiner dan een rijstkorrel.|Bekijk hem op nummer één|Handen houden een kolonie Pectinatella magnifica vast
+s5=Pompeï werd bedolven en daarna verkeerd begrepen|As en puimsteen bedekten de stad tot wel zes meter hoog. Generaties lang vertelden we verhalen over de slachtoffers. In 2024 sprak hun DNA een aantal daarvan tegen.|Bekijk de documentaire, 20 min.|Een muur in Pompeï met de Vesuvius erachter
+s6=Negenenvijftig kisten, nog altijd verzegeld|In 2020 daalden archeologen bij de oudste piramide van Egypte af in schachten onder het zand. Ze vonden beschilderde kisten, opgestapeld in het donker. In 2500 jaar had niemand ze geopend.|Bekijk de documentaire, 19 min.|De trappiramide van Djoser in Saqqara
+s7=De mooiste zaal die je kan doden|Zoek de persoon. In de mijn van Naica groeiden gipskristallen zo lang als een bus, in lucht van 58 °C met bijna 100% vochtigheid. Zonder koelpak heb je maar een paar minuten.|Bekijk het hoofdstuk over Naica|Reusachtige gipskristallen in de mijn van Naica, met een persoon als schaal
+s8=De bodem van de diepste bekende grot|De afdaling in Verjovkina, in de Kaukasus, duurt dagen. In 2018 moest een team dat bij de bodem kampeerde voor zijn leven klimmen terwijl het water achter hen steeg.|Bekijk het hoofdstuk over Verjovkina|Een speleoloog aan een touw in een enorme schacht van Verjovkina
+s9=Een meer dat al miljoenen jaren geen lucht heeft gezien|Die gladde vorm is het Vostokmeer, met radar vanuit de ruimte gezien. In 2012 bereikten boorders het water, door bijna vier kilometer Antarctisch ijs.|Bekijk het hoofdstuk over het Vostokmeer|Radarsatellietbeeld van het ijs boven het Vostokmeer
+== about
+Zo werken we|Curious Wolf vertelt ware verhalen over plekken, vondsten en verschijnselen die verzonnen lijken. Zo pakken we dat aan.
+# Eerst het onderzoek
+Een onderwerp wordt pas een video als er iets degelijks te lezen valt: een gepubliceerde studie, een opgravingsverslag, de pagina van een museum of instantie. De bronnen staan in de beschrijving van de video. Ontbreekt er een, of zitten we ernaast, laat het weten in de reacties.
+# Bekend, of nog in discussie
+Een mysterie is interessanter met het bewijs erbij. We scheiden wat vaststaat van wat nog ter discussie staat. Heeft een legende een gewone verklaring, dan geven we die.
+# Tekst en beeld
+Voor elke video schrijven we een nieuw script. De beelden combineren kaarten, schema’s, museum- en archieffoto’s en korte fragmenten van andere makers, gebruikt als commentaar. Elk fragment krijgt een vermelding in beeld.
+# Waar we AI gebruiken
+De vertelstem en de vertaling leunen op AI-hulpmiddelen, net als sommige illustraties, waaronder de miniaturen. Een illustratie zet een sfeer neer. Het is geen foto en geldt nooit als bewijs. De foto’s op deze website zijn echt en de makers staan onder aan elke pagina.
+# Veertien talen
+Engels komt eerst. Daarna worden de verhalen bewerkt voor dertien andere kanalen, zodat iedereen ze kan horen in de taal waarin die denkt.
+== river-blob
+Wat de klomp in de rivier echt is|We noemden de video ‘niemand kan het verklaren’. Biologen wel. Hier is het antwoord, zonder spanningsopbouw.
+Elke zomer haalt iemand een slijmerige klomp zo groot als een voetbal uit een meer en plaatst de foto online. Een alien-ei? Een dinosaurusbrein? De gissingen zijn beter dan menige horrorfilm.
+De echte naam is *Pectinatella magnifica*. Het is een mosdiertje, een klein waterdier, en deze soort bouwt graag samen.
+# Eén klomp, duizenden dieren
+De patronen aan de buitenkant zijn groepjes individuen, zoïden genaamd. Elk heeft een eigen piepklein kransje tentakels en vangt daarmee algen en andere deeltjes die voorbijdrijven. De gelei eronder maakt de kolonie zelf. Die bestaat bijna helemaal uit water, en daarom zakt een kolonie boven water in elkaar en begint ze te stinken.
+# Hoe ze reist
+Als het water afkoelt, sterft de kolonie. Ze laat kleine harde schijfjes met haakjes achter: statoblasten. Die overleven de kou, haken zich vast aan veren en boten en vormen in de lente nieuwe kolonies. De soort komt uit het oosten van Noord-Amerika en leeft nu ook in delen van Europa en Azië.
+# Moet je je zorgen maken?
+Nee. Ze steekt niet en is geen teken van vergiftigd water. Grote kolonies kunnen buizen en roosters verstoppen, vooral vervelend voor wie ze onderhoudt. Vind je er een, maak dan een foto en laat haar in het water.
+== otzi-new-face
+Ötzi leek niet op zijn portret|De bebaarde, langharige ijsman is beroemd. Zijn genoom beschrijft iemand anders.
+De meesten van ons zien Ötzi op dezelfde manier voor zich: lichte, verweerde huid, verward haar, een dikke baard. Dat gezicht komt van een museumreconstructie, zorgvuldig werk voor die tijd.
+In 2023 publiceerde een team een veel vollediger lezing van zijn genoom. Die wees op een donkerdere huid dan die van Zuid-Europeanen nu, en op een grote kans op kaalheid. De donkere tint van de mummie, lang aan het ijs toegeschreven, lijkt misschien meer op de levende man dan we dachten.
+# Familie van ver
+Uit dezelfde studie bleek dat ruim 90% van zijn afkomst terugging op vroege boeren met wortels in Anatolië, in het huidige Turkije. Dat is uitzonderlijk veel voor een Europeaan uit zijn tijd en doet vermoeden dat zijn gemeenschap in de Alpen vrij geïsoleerd was.
+# Maar goed verbonden
+Geïsoleerd betekende niet afgesneden. Het koper van zijn bijl kwam niet uit de bergen in de buurt. De chemie ervan past bij erts uit het zuiden van Toscane, honderden kilometers verderop.
+# En goed gevoed
+In zijn maag zaten nog gedroogd vlees van steenbok en edelhert, eenkoorn, veel vet en sporen van adelaarsvaren, een giftige plant. Kort na die maaltijd trof een pijl hem van achteren. Wie hem afschoot, en waarom, is nog altijd een open vraag.
+== pompeii-dna
+De moeder van Pompeï was een man|Vier mensen schuilden onder een trap. Wij maakten er een gezin van.
+In een huis in Pompeï stierf een volwassene met een zware gouden armband, met een kind vlakbij. Toen hun lichamen in gips waren gegoten, leek het verhaal zichzelf te schrijven: een moeder en haar zoon, samen tot het einde.
+In 2024 publiceerden genetici DNA uit botresten die nog in verschillende afgietsels zaten. De volwassene met de armband was een man. Hij was geen familie van het kind.
+# De omhelzing
+Een ander beroemd paar, in elkaars armen, werd vaak beschreven als twee zussen, of als moeder en dochter. Het DNA toonde dat minstens een van de twee een man was. Wat ze voor elkaar betekenden, vertellen de genen niet.
+# Een havenstad
+Uit de studie bleek ook dat de geteste mensen grotendeels afstamden van recente immigranten uit het oostelijke Middellandse Zeegebied. Pompeï hoorde bij een rijk waarin veel mensen zich verplaatsten.
+# Wat dit niet bewijst
+Slechts enkele mensen leverden bruikbaar DNA, dus dit is geen portret van de hele stad. En twee mensen die geen familie waren, kunnen best van elkaar hebben gehouden. De les is bescheidener: een houding is geen biografie.

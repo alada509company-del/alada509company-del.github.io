@@ -1,0 +1,79 @@
+home=Curious Wolf: strange but true
+desc=Curious Wolf tells true stories about the strangest places and finds on Earth, from a frozen summit in the Andes to a lake sealed under Antarctic ice.
+vid=Videos
+jour=Journal
+how=How we work
+skip=Skip to content
+intro=True stories about the strangest places on Earth. Start at the top of a volcano and keep going down.
+sub=Watch on YouTube
+stops=Stops
+surface=The surface
+latest=Latest videos
+all=All videos on YouTube
+jh=From the journal
+lh=One pack, fourteen languages
+lp=The same stories, retold for each audience on its own channel. English is the original version.
+wh=How a video gets made
+wp1=We start with a question and look for published research before writing a word. If scientists disagree, we say so.
+wp2=Each script is written from scratch. Films use maps, archive images and short excerpts from other creators, credited on screen.
+wl=Read the full method
+cred=Photo credits
+cl=Photos cropped and resized. All come from Wikimedia Commons.
+pd=Public domain
+foot=Curious Wolf is an independent channel. To reach us, leave a comment under any video.
+src=Sources
+watch=Watch the video
+more=More from the journal
+eng=in English
+langs=Language
+s1=Three children sleep at the top of a volcano|In 1999, archaeologists dug into a stone platform near the summit of Llullaillaco, between Argentina and Chile. They found three Inca children, frozen for 500 years and almost untouched by time.|Watch the documentary, 1 h|The Llullaillaco volcano
+s2=A murder victim waits 5,300 years for an X-ray|Two hikers thought they had found a lost climber. Ötzi carried a copper axe like this one, and a flint arrowhead in his shoulder that nobody noticed for ten years.|Watch Ötzi’s story, 16 min|Replica of Ötzi’s copper axe
+s3=You could cross the Eye of the Sahara and never see it|From orbit it is a perfect bullseye about 40 km wide. From the ground it looks like this. It is not an impact crater: it is a dome of rock that erosion sliced flat.|Watch this part of the desert video|The Richat Structure seen from the ground
+s4=The blob in the river is an animal. Thousands, in fact.|It feels like jelly and looks like a brain. Pectinatella magnifica is a colony of tiny filter feeders, each one smaller than a grain of rice.|See it at number one|Hands holding a colony of Pectinatella magnifica
+s5=Pompeii was buried, then misread|Ash and pumice covered the city up to six metres deep. For generations we told stories about its victims. In 2024, their DNA contradicted several of them.|Watch the documentary, 20 min|A wall in Pompeii with Vesuvius behind it
+s6=Fifty-nine coffins, still sealed|In 2020, near the oldest pyramid in Egypt, archaeologists went down shafts in the sand and found painted coffins stacked in the dark. Nobody had opened them for 2,500 years.|Watch the documentary, 19 min|The step pyramid of Djoser at Saqqara
+s7=The most beautiful room that can kill you|Look for the person. In the Naica mine, gypsum crystals grew as long as a bus, in air at 58 °C and close to 100% humidity. Without a cooling suit, you have minutes.|Watch the Naica chapter|Giant gypsum crystals in the Naica mine, with a person for scale
+s8=The bottom of the deepest known cave|Veryovkina, in the Caucasus, takes days to descend. In 2018 a team camped near the bottom had to climb for their lives as floodwater rose behind them.|Watch the Veryovkina chapter|A caver on a rope in a huge shaft of Veryovkina Cave
+s9=A lake that has not seen the sky for millions of years|That smooth shape is Lake Vostok, seen by radar from space. Drillers reached its water in 2012, through almost four kilometres of Antarctic ice.|Watch the Lake Vostok chapter|Radar satellite image of the ice above Lake Vostok
+== about
+How we work|Curious Wolf tells true stories about places, finds and phenomena that sound made up. This is how we go about it.
+# Research first
+A subject only becomes a video once there is something solid to read: a published study, an excavation report, a museum or agency page. Research sources go in the video description. If one is missing, or if we got something wrong, tell us in the comments.
+# Known, or still debated
+Mysteries are more interesting with their evidence attached. We separate what has been established from what is still being argued about, and when a legend has an ordinary explanation, we give it.
+# Script and picture
+We write a new script for every video. The pictures combine maps, diagrams, museum and archive photographs, and short excerpts from other creators used for commentary. Each excerpt is credited on screen.
+# Where we use AI
+Narration and translation rely on AI tools, and so do some illustrations, including thumbnails. An illustration sets a mood. It is not a photograph and never counts as evidence. The photographs on this website are real, and their authors are listed at the bottom of each page.
+# Fourteen languages
+English comes first. The stories are then adapted for thirteen other channels, so that people can hear them in the language they think in.
+== river-blob
+What the river blob really is|We titled the video “no one can explain it”. Biologists can. Here is the answer, without the suspense.
+Every summer, someone pulls a slimy, football-sized lump out of a lake and posts the picture. Alien egg? Dinosaur brain? The guesses are better than the usual horror film.
+The real name is *Pectinatella magnifica*, the magnificent bryozoan. Bryozoans are small aquatic animals, and this species has a habit of building together.
+# One lump, thousands of animals
+The patterns on the surface are groups of individuals called zooids. Each has its own tiny crown of tentacles, and uses it to catch algae and other particles drifting past. The jelly underneath is something they make themselves. It is almost entirely water, which explains why a colony lifted into the air sags and starts to smell.
+# How it travels
+When the water cools, the colony dies. It leaves behind hard little discs called statoblasts, edged with hooks. They survive the cold, cling to feathers and boats, and start new colonies in spring. The species comes from eastern North America and now lives in parts of Europe and Asia too.
+# Should you worry?
+No. It does not sting, and it is not a sign that the water is poisoned. Large colonies can block pipes and grates, which is mostly a problem for the people who look after them. If you find one, take a photo and leave it in the water.
+== otzi-new-face
+Ötzi did not look like his portrait|The bearded, long-haired Iceman is famous. His genome describes someone else.
+Most of us picture Ötzi the same way: weathered pale skin, tangled hair, a thick beard. That face comes from a museum reconstruction, and it was a careful piece of work for its time.
+Then, in 2023, a team published a much more complete reading of his genome. It pointed to skin darker than that of today’s southern Europeans, and to a strong likelihood of baldness. The dark tone of the mummy, long blamed on the ice, may be closer to the living man than we thought.
+# A family from far away
+The same study found that more than 90% of his ancestry came from early farmers whose roots lay in Anatolia, in present-day Turkey. That is unusually high for a European of his time, and suggests that his community in the Alps was fairly isolated.
+# But well connected
+Isolated did not mean cut off. The copper in his axe did not come from the nearby mountains. Its chemistry matches ore from southern Tuscany, hundreds of kilometres to the south.
+# And well fed
+His stomach still held dried ibex and red deer, einkorn wheat, a lot of fat and traces of bracken, a toxic fern. Shortly after that meal, an arrow hit him from behind. Who shot it, and why, is still an open question.
+== pompeii-dna
+The mother of Pompeii was a man|Four people sheltered under a staircase. We turned them into a family.
+In a house in Pompeii, an adult wearing a heavy golden bracelet died with a child close by. Once their bodies were cast in plaster, the story seemed to write itself: a mother and her son, together to the end.
+In 2024, geneticists published DNA recovered from bone fragments still inside several casts. The adult with the bracelet was a man. He was not related to the child.
+# The embrace
+Another famous pair, locked in each other’s arms, was often described as two sisters, or as a mother and daughter. The DNA showed that at least one of them was male. Who they were to each other, the genes cannot say.
+# A port city
+The study also found that the people tested descended largely from recent immigrants from the eastern Mediterranean. Pompeii was part of a very mobile empire.
+# What this does not prove
+Only a handful of people gave usable DNA, so this is not a portrait of the whole city. And two people who were not related could still have loved each other. The lesson is a more modest one: a pose is not a biography.

@@ -1,0 +1,79 @@
+home=Curious Wolf: kỳ lạ nhưng có thật
+desc=Curious Wolf kể những câu chuyện có thật về các địa điểm và phát hiện kỳ lạ nhất Trái Đất, từ một đỉnh núi băng giá trên dãy Andes đến một hồ nước bị khóa kín dưới lớp băng Nam Cực.
+vid=Video
+jour=Bài viết
+how=Cách chúng tôi làm
+skip=Đến nội dung chính
+intro=Chuyện có thật về những nơi kỳ lạ nhất Trái Đất. Bắt đầu từ đỉnh một ngọn núi lửa rồi cứ thế đi xuống.
+sub=Xem kênh YouTube
+stops=Điểm dừng
+surface=Mặt nước
+latest=Video mới nhất
+all=Tất cả video trên YouTube
+jh=Bài viết
+lh=Một bầy sói, mười bốn ngôn ngữ
+lp=Vẫn những câu chuyện ấy, được chuyển thể cho từng khán giả trên kênh riêng. Bản gốc là tiếng Anh.
+wh=Một video ra đời như thế nào
+wp1=Chúng tôi bắt đầu từ một câu hỏi và tìm các nghiên cứu đã công bố trước khi viết chữ đầu tiên. Khi giới khoa học chưa thống nhất, chúng tôi nói rõ điều đó.
+wp2=Mỗi kịch bản đều được viết mới. Video dùng bản đồ, hình ảnh tư liệu và những đoạn ngắn của các nhà sáng tạo khác, có ghi nguồn trên màn hình.
+wl=Đọc toàn bộ cách làm
+cred=Nguồn ảnh
+cl=Ảnh đã được cắt và đổi kích thước. Tất cả đều lấy từ Wikimedia Commons.
+pd=Phạm vi công cộng
+foot=Curious Wolf là một kênh độc lập. Muốn liên hệ, hãy để lại bình luận dưới bất kỳ video nào.
+src=Nguồn
+watch=Xem video
+more=Bài viết khác
+eng=tiếng Anh
+langs=Ngôn ngữ
+s1=Ba đứa trẻ ngủ yên trên đỉnh núi lửa|Năm 1999, các nhà khảo cổ khai quật một bệ đá gần đỉnh Llullaillaco, giữa Argentina và Chile. Họ tìm thấy ba đứa trẻ Inca, đóng băng suốt 500 năm và gần như còn nguyên vẹn.|Xem phim tài liệu, 1 giờ|Núi lửa Llullaillaco
+s2=Nạn nhân án mạng chờ 5.300 năm để được chụp X-quang|Hai người đi bộ đường dài tưởng đã tìm thấy một nhà leo núi mất tích. Ötzi mang theo chiếc rìu đồng giống thế này, còn trên vai là một mũi tên đá lửa mà suốt mười năm không ai nhận ra.|Xem câu chuyện của Ötzi, 16 phút|Bản sao chiếc rìu đồng của Ötzi
+s3=Bạn có thể băng qua Con mắt Sahara mà không hề thấy nó|Từ không gian, đó là một hồng tâm hoàn hảo rộng khoảng 40 km. Từ mặt đất, nó trông thế này. Đây không phải hố thiên thạch mà là một vòm đá bị xói mòn bào phẳng.|Xem đoạn này trong video về sa mạc|Cấu trúc Richat nhìn từ mặt đất
+s4=Khối nhầy dưới sông là động vật. Đúng hơn là hàng nghìn con.|Sờ vào như thạch, nhìn như bộ não. Pectinatella magnifica là một tập đoàn những sinh vật lọc nước tí hon, mỗi con nhỏ hơn một hạt gạo.|Xem ở vị trí số một|Đôi tay nâng một tập đoàn Pectinatella magnifica
+s5=Pompeii bị vùi lấp, rồi bị hiểu lầm|Tro và đá bọt phủ lên thành phố, có nơi dày tới sáu mét. Qua nhiều thế hệ, chúng ta kể chuyện về các nạn nhân. Năm 2024, ADN của họ đã bác bỏ vài câu chuyện trong số đó.|Xem phim tài liệu, 20 phút|Một bức tường ở Pompeii, phía sau là núi Vesuvius
+s6=Năm mươi chín cỗ quan tài vẫn còn niêm phong|Năm 2020, gần kim tự tháp cổ nhất Ai Cập, các nhà khảo cổ xuống những giếng sâu dưới cát và thấy các cỗ quan tài sơn màu xếp chồng trong bóng tối. Suốt 2.500 năm, chưa ai mở chúng ra.|Xem phim tài liệu, 19 phút|Kim tự tháp bậc thang của Djoser ở Saqqara
+s7=Căn phòng đẹp nhất có thể giết chết bạn|Hãy tìm người trong ảnh. Trong mỏ Naica, tinh thể thạch cao mọc dài bằng một chiếc xe buýt, giữa không khí 58 °C và độ ẩm gần 100%. Không có bộ đồ làm mát, bạn chỉ có vài phút.|Xem chương về Naica|Những tinh thể thạch cao khổng lồ trong mỏ Naica, có một người để so sánh kích thước
+s8=Đáy của hang động sâu nhất từng biết|Phải mất nhiều ngày để xuống hang Veryovkina ở vùng Kavkaz. Năm 2018, một nhóm cắm trại gần đáy đã phải leo lên để giữ mạng khi nước dâng ngay phía sau.|Xem chương về Veryovkina|Một nhà thám hiểm bám dây trong giếng khổng lồ của hang Veryovkina
+s9=Hồ nước hàng triệu năm chưa thấy bầu trời|Vùng phẳng mịn ấy là hồ Vostok, nhìn bằng radar từ không gian. Năm 2012, đội khoan chạm tới nước hồ sau khi xuyên qua gần bốn kilômét băng Nam Cực.|Xem chương về hồ Vostok|Ảnh radar vệ tinh chụp lớp băng phía trên hồ Vostok
+== about
+Cách chúng tôi làm|Curious Wolf kể chuyện có thật về những nơi chốn, phát hiện và hiện tượng nghe như bịa. Đây là cách chúng tôi thực hiện.
+# Nghiên cứu trước
+Một đề tài chỉ thành video khi có tài liệu đáng tin để đọc: một nghiên cứu đã công bố, một báo cáo khai quật, trang của bảo tàng hoặc cơ quan. Nguồn được ghi trong phần mô tả video. Nếu thiếu nguồn nào, hoặc nếu chúng tôi sai, hãy cho biết trong phần bình luận.
+# Đã rõ hay còn tranh luận
+Bí ẩn thú vị hơn khi đi kèm bằng chứng. Chúng tôi tách điều đã được xác lập khỏi điều còn đang tranh cãi. Nếu một truyền thuyết có lời giải thích bình thường, chúng tôi sẽ nói ra.
+# Kịch bản và hình ảnh
+Mỗi video có một kịch bản mới. Hình ảnh kết hợp bản đồ, sơ đồ, ảnh bảo tàng và lưu trữ, cùng những đoạn ngắn của các nhà sáng tạo khác dùng để bình luận. Mỗi đoạn đều được ghi nguồn trên màn hình.
+# Chúng tôi dùng AI ở đâu
+Phần đọc lời và bản dịch có dùng công cụ AI, một số hình minh họa cũng vậy, kể cả ảnh thu nhỏ. Hình minh họa tạo không khí. Đó không phải ảnh chụp và không bao giờ được coi là bằng chứng. Ảnh trên trang web này là ảnh thật, tên tác giả nằm ở cuối mỗi trang.
+# Mười bốn ngôn ngữ
+Bản tiếng Anh ra đời trước. Sau đó các câu chuyện được chuyển thể cho mười ba kênh khác, để ai cũng có thể nghe bằng chính ngôn ngữ mình suy nghĩ.
+== river-blob
+Khối nhầy dưới sông thật ra là gì|Chúng tôi đặt tên video là “không ai giải thích được”. Các nhà sinh học thì có. Đây là câu trả lời, không úp mở.
+Mỗi mùa hè lại có người vớt từ hồ lên một khối nhầy to bằng quả bóng đá rồi đăng ảnh. Trứng người ngoài hành tinh? Não khủng long? Các phỏng đoán còn hay hơn nhiều phim kinh dị.
+Tên thật của nó là *Pectinatella magnifica*. Đây là một loài động vật hình rêu, sống dưới nước và rất nhỏ, thích cùng nhau xây tổ.
+# Một khối, hàng nghìn con vật
+Hoa văn trên bề mặt là các nhóm cá thể gọi là zooid. Mỗi cá thể có một vành xúc tu tí hon để bắt tảo và những hạt nhỏ trôi qua. Lớp thạch bên dưới do chính tập đoàn tạo ra. Nó gần như chỉ là nước, nên khi bị vớt lên, khối này xẹp xuống và bắt đầu bốc mùi.
+# Nó di chuyển thế nào
+Khi nước lạnh đi, tập đoàn chết. Nó để lại những đĩa nhỏ, cứng, viền đầy móc, gọi là statoblast. Chúng chịu được lạnh, bám vào lông chim và thuyền, rồi tạo nên tập đoàn mới vào mùa xuân. Loài này có gốc ở miền đông Bắc Mỹ, nay sống cả ở một số vùng châu Âu và châu Á.
+# Có cần lo không?
+Không. Nó không đốt và cũng không phải dấu hiệu nước bị nhiễm độc. Những tập đoàn lớn có thể làm tắc ống và lưới chắn, chủ yếu gây phiền cho người bảo trì. Nếu bắt gặp, hãy chụp ảnh rồi để nó lại dưới nước.
+== otzi-new-face
+Ötzi không giống bức chân dung của mình|Người Băng râu rậm, tóc dài rất nổi tiếng. Bộ gen của ông lại mô tả một người khác.
+Hầu hết chúng ta hình dung Ötzi giống nhau: da sáng sạm nắng gió, tóc rối, râu dày. Gương mặt ấy đến từ một bản phục dựng của bảo tàng, một công trình kỹ lưỡng vào thời đó.
+Năm 2023, một nhóm nghiên cứu công bố bản giải mã bộ gen đầy đủ hơn nhiều. Kết quả cho thấy làn da sẫm hơn người Nam Âu ngày nay và khả năng hói đầu rất cao. Màu sẫm của xác ướp, lâu nay được cho là do băng, có thể gần với người thật hơn ta tưởng.
+# Dòng họ từ phương xa
+Cũng nghiên cứu này cho thấy hơn 90% tổ tiên của ông là những nông dân đầu tiên có gốc ở Anatolia, thuộc Thổ Nhĩ Kỳ ngày nay. Tỷ lệ ấy cao khác thường với một người châu Âu thời đó và gợi ý rằng cộng đồng của ông trên dãy Alps khá biệt lập.
+# Nhưng vẫn giao lưu rộng
+Biệt lập không có nghĩa là bị cắt đứt. Đồng trong chiếc rìu không đến từ những ngọn núi gần đó. Thành phần của nó khớp với quặng ở miền nam Toscana, cách hàng trăm kilômét.
+# Và ăn uống đầy đủ
+Trong dạ dày ông vẫn còn thịt khô của dê núi và hươu đỏ, lúa mì einkorn, nhiều mỡ và dấu vết của dương xỉ diều hâu, một loài cây độc. Không lâu sau bữa ăn ấy, một mũi tên bắn trúng ông từ phía sau. Ai bắn, và vì sao, đến nay vẫn chưa có lời đáp.
+== pompeii-dna
+Người mẹ ở Pompeii là đàn ông|Bốn người trú dưới một cầu thang. Chúng ta đã biến họ thành một gia đình.
+Trong một ngôi nhà ở Pompeii, một người lớn đeo vòng tay vàng nặng đã chết, bên cạnh là một đứa trẻ. Khi thi thể họ được đúc bằng thạch cao, câu chuyện dường như tự viết nên: một người mẹ và con trai, bên nhau đến phút cuối.
+Năm 2024, các nhà di truyền học công bố ADN lấy từ những mảnh xương còn sót trong một số khuôn đúc. Người lớn đeo vòng là đàn ông. Ông không có quan hệ huyết thống với đứa trẻ.
+# Cái ôm
+Một cặp nổi tiếng khác, đang ôm chặt nhau, thường được mô tả là hai chị em, hoặc mẹ và con gái. ADN cho thấy ít nhất một trong hai người là nam. Họ là gì của nhau thì gen không nói được.
+# Một thành phố cảng
+Nghiên cứu cũng cho thấy những người được xét nghiệm phần lớn là hậu duệ của những người nhập cư chưa lâu từ phía đông Địa Trung Hải. Pompeii thuộc về một đế chế mà con người di chuyển rất nhiều.
+# Những gì điều này chưa chứng minh
+Chỉ vài người cho ADN dùng được, nên đây không phải chân dung của cả thành phố. Và hai người không cùng huyết thống vẫn có thể yêu thương nhau. Bài học khiêm tốn hơn: một tư thế không phải là một tiểu sử.

@@ -1,0 +1,79 @@
+home=Curious Wolf: strano ma vero
+desc=Curious Wolf racconta storie vere sui luoghi e i ritrovamenti più strani della Terra, da una vetta ghiacciata delle Ande a un lago sigillato sotto il ghiaccio dell’Antartide.
+vid=Video
+jour=Diario
+how=Come lavoriamo
+skip=Vai al contenuto
+intro=Storie vere sui luoghi più strani della Terra. Parti dalla cima di un vulcano e continua a scendere.
+sub=Guarda il canale YouTube
+stops=Tappe
+surface=La superficie
+latest=Ultimi video
+all=Tutti i video su YouTube
+jh=Dal diario
+lh=Un branco, quattordici lingue
+lp=Le stesse storie, adattate per ogni pubblico sul proprio canale. La versione originale è in inglese.
+wh=Come nasce un video
+wp1=Partiamo da una domanda e cerchiamo studi pubblicati prima di scrivere una parola. Se gli scienziati non sono d’accordo, lo diciamo.
+wp2=Ogni testo è scritto da zero. I video usano mappe, immagini d’archivio e brevi estratti di altri autori, citati sullo schermo.
+wl=Leggi tutto il metodo
+cred=Crediti fotografici
+cl=Foto ritagliate e ridimensionate. Provengono tutte da Wikimedia Commons.
+pd=Pubblico dominio
+foot=Curious Wolf è un canale indipendente. Per contattarci, lascia un commento sotto un video.
+src=Fonti
+watch=Guarda il video
+more=Altro dal diario
+eng=in inglese
+langs=Lingua
+s1=Tre bambini dormono in cima a un vulcano|Nel 1999 alcuni archeologi scavarono una piattaforma di pietra vicino alla vetta del Llullaillaco, tra Argentina e Cile. Trovarono tre bambini inca, congelati da 500 anni e quasi intatti.|Guarda il documentario, 1 h|Il vulcano Llullaillaco
+s2=La vittima di un omicidio aspetta una radiografia per 5300 anni|Due escursionisti credevano di aver trovato un alpinista disperso. Ötzi portava un’ascia di rame come questa e, nella spalla, una punta di freccia in selce che nessuno notò per dieci anni.|Guarda la storia di Ötzi, 16 min|Replica dell’ascia di rame di Ötzi
+s3=Potresti attraversare l’Occhio del Sahara senza vederlo|Dallo spazio è un bersaglio perfetto, largo circa 40 km. Da terra si presenta così. Non è un cratere da impatto, ma una cupola di roccia che l’erosione ha tagliato di netto.|Guarda questa parte del video sul deserto|La struttura di Richat vista da terra
+s4=La massa nel fiume è un animale. Anzi, migliaia.|Al tatto è gelatina, alla vista un cervello. Pectinatella magnifica è una colonia di minuscoli animali filtratori, ciascuno più piccolo di un chicco di riso.|Guardala al numero uno|Mani che reggono una colonia di Pectinatella magnifica
+s5=Pompei fu sepolta, poi fraintesa|Cenere e pomice coprirono la città fino a sei metri di spessore. Per generazioni abbiamo raccontato storie sulle sue vittime. Nel 2024 il loro DNA ne ha smentite diverse.|Guarda il documentario, 20 min|Un muro di Pompei con il Vesuvio sullo sfondo
+s6=Cinquantanove sarcofagi ancora sigillati|Nel 2020, vicino alla piramide più antica d’Egitto, gli archeologi si calarono in pozzi scavati nella sabbia e trovarono sarcofagi dipinti, impilati nel buio. Nessuno li apriva da 2500 anni.|Guarda il documentario, 19 min|La piramide a gradoni di Djoser, a Saqqara
+s7=La stanza più bella che può ucciderti|Cerca la persona. Nella miniera di Naica i cristalli di gesso sono cresciuti fino alla lunghezza di un autobus, in un’aria a 58 °C e con quasi il 100% di umidità. Senza una tuta refrigerata hai pochi minuti.|Guarda il capitolo su Naica|Cristalli di gesso giganti nella miniera di Naica, con una persona come scala
+s8=Il fondo della grotta più profonda conosciuta|Servono giorni per scendere nella Veryovkina, nel Caucaso. Nel 2018 una squadra accampata vicino al fondo dovette risalire per salvarsi mentre l’acqua cresceva alle sue spalle.|Guarda il capitolo sulla Veryovkina|Uno speleologo su corda in un enorme pozzo della Veryovkina
+s9=Un lago che non vede il cielo da milioni di anni|Quella forma liscia è il lago Vostok, visto dal radar nello spazio. Le trivelle raggiunsero la sua acqua nel 2012, attraverso quasi quattro chilometri di ghiaccio antartico.|Guarda il capitolo sul lago Vostok|Immagine radar da satellite del ghiaccio sopra il lago Vostok
+== about
+Come lavoriamo|Curious Wolf racconta storie vere su luoghi, ritrovamenti e fenomeni che sembrano inventati. Ecco come procediamo.
+# Prima la ricerca
+Un argomento diventa un video solo se c’è qualcosa di solido da leggere: uno studio pubblicato, un rapporto di scavo, la pagina di un museo o di un’agenzia. Le fonti vanno nella descrizione del video. Se ne manca una, o se abbiamo sbagliato, scrivicelo nei commenti.
+# Ciò che si sa e ciò che si discute
+Un mistero è più interessante insieme alle sue prove. Separiamo ciò che è accertato da ciò che è ancora in discussione e, quando una leggenda ha una spiegazione comune, la diamo.
+# Testo e immagini
+Scriviamo un testo nuovo per ogni video. Le immagini uniscono mappe, schemi, fotografie di musei e archivi e brevi estratti di altri autori usati come commento. Ogni estratto è citato sullo schermo.
+# Dove usiamo l’IA
+La narrazione e la traduzione si basano su strumenti di IA, come pure alcune illustrazioni, comprese le miniature. Un’illustrazione crea un’atmosfera. Non è una fotografia e non vale mai come prova. Le fotografie di questo sito sono reali e i loro autori sono elencati in fondo a ogni pagina.
+# Quattordici lingue
+L’inglese viene prima. Poi le storie vengono adattate per altri tredici canali, perché ognuno possa ascoltarle nella lingua in cui pensa.
+== river-blob
+Che cos’è davvero la massa del fiume|Abbiamo intitolato il video «nessuno sa spiegarlo». I biologi sì. Ecco la risposta, senza suspense.
+Ogni estate qualcuno tira fuori da un lago una palla viscida grande come un pallone e pubblica la foto. Uovo alieno? Cervello di dinosauro? Le ipotesi battono molti film dell’orrore.
+Il suo vero nome è *Pectinatella magnifica*. È un briozoo, un piccolo animale acquatico, e a questa specie piace costruire in gruppo.
+# Una palla, migliaia di animali
+I disegni sulla superficie sono gruppi di individui chiamati zooidi. Ognuno ha una propria minuscola corona di tentacoli, con cui cattura alghe e altre particelle di passaggio. La gelatina sottostante è prodotta dalla colonia stessa. È quasi tutta acqua, e per questo una colonia fuori dal lago si affloscia e comincia a puzzare.
+# Come viaggia
+Quando l’acqua si raffredda, la colonia muore. Lascia piccoli dischi duri bordati di uncini, gli statoblasti. Resistono al freddo, si attaccano a piume e barche e in primavera formano nuove colonie. La specie viene dal Nord America orientale e oggi vive anche in alcune zone d’Europa e d’Asia.
+# C’è da preoccuparsi?
+No. Non punge e non è segno di acqua avvelenata. Le colonie grandi possono ostruire tubi e griglie, un problema soprattutto per chi se ne occupa. Se ne trovi una, fai una foto e lasciala in acqua.
+== otzi-new-face
+Ötzi non somigliava al suo ritratto|L’Uomo venuto dal ghiaccio, barbuto e capellone, è famoso. Il suo genoma descrive qualcun altro.
+Quasi tutti immaginiamo Ötzi allo stesso modo: pelle chiara e segnata, capelli arruffati, barba folta. Quel volto viene da una ricostruzione museale, un lavoro accurato per la sua epoca.
+Nel 2023 un gruppo di ricerca ha pubblicato una lettura molto più completa del suo genoma. Indica una pelle più scura di quella degli attuali europei del sud e un’alta probabilità di calvizie. Il colore scuro della mummia, a lungo attribuito al ghiaccio, potrebbe essere più vicino all’uomo vivo di quanto pensassimo.
+# Una famiglia venuta da lontano
+Lo stesso studio ha rilevato che oltre il 90% dei suoi antenati erano tra i primi agricoltori con radici in Anatolia, nell’odierna Turchia. È una quota molto alta per un europeo del suo tempo e suggerisce che la sua comunità alpina fosse piuttosto isolata.
+# Ma ben collegata
+Isolata non significa tagliata fuori. Il rame della sua ascia non veniva dai monti vicini. La sua chimica corrisponde a un minerale della Toscana meridionale, a centinaia di chilometri.
+# E ben nutrita
+Nel suo stomaco c’erano ancora carne secca di stambecco e cervo, farro monococco, molto grasso e tracce di felce aquilina, una pianta tossica. Poco dopo quel pasto una freccia lo colpì alle spalle. Chi l’abbia scoccata, e perché, è ancora una domanda aperta.
+== pompeii-dna
+La madre di Pompei era un uomo|Quattro persone si ripararono sotto una scala. Noi ne abbiamo fatto una famiglia.
+In una casa di Pompei un adulto con un pesante bracciale d’oro morì con un bambino vicino. Quando i corpi furono riprodotti nel gesso, la storia sembrò scriversi da sola: una madre e suo figlio, insieme fino alla fine.
+Nel 2024 alcuni genetisti hanno pubblicato il DNA ricavato da frammenti d’osso rimasti in diversi calchi. L’adulto con il bracciale era un uomo. Non era parente del bambino.
+# L’abbraccio
+Un’altra coppia famosa, stretta in un abbraccio, veniva spesso descritta come due sorelle, o madre e figlia. Il DNA ha mostrato che almeno una delle due persone era un uomo. Che cosa fossero l’uno per l’altra, i geni non lo dicono.
+# Una città portuale
+Lo studio ha anche rilevato che le persone analizzate discendevano in gran parte da immigrati recenti dal Mediterraneo orientale. Pompei faceva parte di un impero in cui ci si spostava molto.
+# Che cosa non dimostra
+Solo poche persone hanno fornito DNA utilizzabile, quindi questo non è il ritratto dell’intera città. E due persone non imparentate potevano comunque volersi bene. La lezione è più modesta: una posa non è una biografia.
